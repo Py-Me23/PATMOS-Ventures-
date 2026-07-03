@@ -297,7 +297,7 @@ export default function HomeView({ onPageChange, onSelectService }: HomeViewProp
               Current Opportunity
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-brand-blue-950 tracking-tight">
-              Agriculture Work Opportunity — Denmark
+               Agricultural Internship Opportunity For Students — Denmark
             </h2>
             <p className="text-sm text-gray-500 leading-relaxed">
               Patmos Dimension Group is coordinating and facilitating placements for agricultural workers in Denmark. Your priority is our business.

@@ -337,7 +337,7 @@ export default function HomeView({ onPageChange, onSelectService }: HomeViewProp
                   </h4>
                   <ul className="space-y-2">
                     {[
-                      'Must be 18–35 years old',
+                      'Must be 18–29 years old',
                       'Current agricultural students',
                       'Agriculture, animal & livestock science backgrounds accepted'
                     ].map((item, i) => (
@@ -359,7 +359,7 @@ export default function HomeView({ onPageChange, onSelectService }: HomeViewProp
                       'Academic Certificate & Transcript',
                       'Current CV',
                       'Drivers license (optional)',
-                      'IELTS minimum 3.50',
+                      'IELTS minimum 3.0',
                       'All expenses paid by candidate'
                     ].map((item, i) => (
                       <li key={i} className="flex items-start gap-2 text-xs text-gray-600 font-sans">
